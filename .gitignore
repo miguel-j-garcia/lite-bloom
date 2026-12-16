@@ -1,0 +1,5 @@
+# lite-bloom (miguel-j-garcia) local ignores
+.DS_Store
+*.local
+.vscode/
+coverage/
