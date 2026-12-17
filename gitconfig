@@ -1,0 +1,5 @@
+# lite-bloom (miguel-j-garcia): Small helper utilities collected over time.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
